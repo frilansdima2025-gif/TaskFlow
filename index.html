@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow — ToDo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>TaskFlow</h1>
+      <p class="subtitle">Проста ToDo-програма для навчального проєкту</p>
+    </header>
+
+    <section class="new-task">
+      <input id="taskTitle" type="text" placeholder="Нова задача..." />
+      <input id="taskTag" type="text" placeholder="Тег (опційно)" />
+      <input id="taskDue" type="date" />
+      <button id="addBtn">Додати</button>
+    </section>
+
+    <section class="toolbar">
+      <select id="filterStatus">
+        <option value="all">Усі</option>
+        <option value="active">Активні</option>
+        <option value="done">Виконані</option>
+      </select>
+      <input id="filterTag" type="text" placeholder="Фільтр за тегом..." />
+      <button id="clearDoneBtn">Очистити виконані</button>
+    </section>
+
+    <ul id="list" class="list"></ul>
+
+    <footer>
+      <p>Збереження в <code>localStorage</code>. Автор: команда Nigersgroup.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
